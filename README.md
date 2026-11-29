@@ -5,7 +5,7 @@
 The tool takes an *Aadaya Pramana Patra* (Income Certificate) application from the Nadakacheri counter to the Tahsildar's signature. AI helps at each step. The officer always makes the decision.
 
 - **Live demo:** *link coming soon* (the first load can take ~30 s while the free instance wakes up)
-- **Source code:** https://github.com/AnikaMythriN/aadaya-sahayak
+- **Source code:** https://github.com/AnikaMythriN/Aadaya-sahayak
 - **Logins:** all accounts use the password `Demo@123`
 
 | Username | Role | What they do |
@@ -174,7 +174,7 @@ client/src/
 Prerequisites: **Node.js 22.13 or newer** (24 recommended).
 
 ```bash
-git clone https://github.com/AnikaMythriN/aadaya-sahayak.git
+git clone https://github.com/AnikaMythriN/Aadaya-sahayak.git
 cd aadaya-sahayak
 npm install                 # server dependencies
 npm run build               # installs and builds the React client
