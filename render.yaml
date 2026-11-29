@@ -1,0 +1,22 @@
+# One-click deploy on Render (Blueprint). Free plan: the disk is ephemeral, so demo data re-seeds on each restart.
+services:
+  - type: web
+    name: aadaya-sahayak
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 24
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CERT_SIGNING_SECRET
+        generateValue: true
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: AI_EFFORT
+        value: low
