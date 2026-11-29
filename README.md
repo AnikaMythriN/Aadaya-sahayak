@@ -4,7 +4,8 @@
 
 The tool takes an *Aadaya Pramana Patra* (Income Certificate) application from the Nadakacheri counter to the Tahsildar's signature. AI helps at each step. The officer always makes the decision.
 
-- **Live demo:** `<your-render-url>` (the first load can take ~30 s while the free instance wakes up)
+- **Live demo:** *link coming soon* (the first load can take ~30 s while the free instance wakes up)
+- **Source code:** https://github.com/AnikaMythriN/aadaya-sahayak
 - **Logins:** all accounts use the password `Demo@123`
 
 | Username | Role | What they do |
@@ -173,6 +174,8 @@ client/src/
 Prerequisites: **Node.js 22.13 or newer** (24 recommended).
 
 ```bash
+git clone https://github.com/AnikaMythriN/aadaya-sahayak.git
+cd aadaya-sahayak
 npm install                 # server dependencies
 npm run build               # installs and builds the React client
 cp .env.example .env        # optional: add ANTHROPIC_API_KEY for full AI (Windows: copy .env.example .env)
@@ -188,9 +191,9 @@ Without an API key, the app runs fully in **offline rule-based mode**; the sideb
 
 ## 7. Deploy (Render, free)
 
-1. Push this repository to GitHub.
+1. Fork or push this repository to your GitHub account.
 2. On https://render.com choose **New → Blueprint** and select the repo (it reads `render.yaml`).
-3. When asked, paste `ANTHROPIC_API_KEY`. `JWT_SECRET` is generated automatically.
+3. When asked for `ANTHROPIC_API_KEY`, paste a key for full AI, or leave it blank to run in offline rule-based mode. `JWT_SECRET` and `CERT_SIGNING_SECRET` are generated automatically.
 4. Open the URL and log in with the accounts above.
 
 The certificate QR code automatically uses the Render URL (`RENDER_EXTERNAL_URL`); elsewhere, set `PUBLIC_URL`. When running locally, the QR points to `localhost`, so a phone cannot open it; click the link under the QR instead.
